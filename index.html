@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relâmpago McQueen #95 </title>
+ <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <div class="logo">
+        <span class="numero">95</span>
+        <strong>Relâmpago McQueen</strong>
+      </div>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#curiosidades">Curiosidades</a>
+        <a href="#simulador">Simulador</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre" class="secao hero">
+      <div class="container grid-2">
+        <div>
+          <h1>Ka-chow! O Carro #95</h1>
+          <p>
+            Relâmpago McQueen é o protagonista da franquia <em>Carros</em>, da Pixar.
+            Após ir parar em Radiator Springs, ele aprende que amizade, paciência e
+            trabalho em equipe importam tanto quanto velocidade.
+          </p>
+          <a href="#simulador" class="botao">Calcular Corrida</a>
+        </div>
+
+        <figure class="card-imagem">
+          <img
+            src="img/relampago mcqueen.png"
+            alt="Relâmpago McQueen vermelho número 95"
+            height="400"
+            width="450"
+          />
+          <figcaption>Relâmpago McQueen, o corredor #95 da Rust-eze.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="curiosidades" class="secao secao-escura">
+      <div class="container grid-2">
+        <figure class="card-imagem">
+          <img
+            src="img/relampago mcqueen 2.jpg"
+            alt="Modelo do Relâmpago McQueen com raio amarelo"
+            height="400"
+            width="450"
+          />
+          <figcaption>Relâmpago McQueen.</figcaption>
+        </figure>
+
+        <div class="card">
+          <h2>Curiosidades Rápidas</h2>
+          <ul class="lista">
+            <li><strong>Número 95:</strong> homenageia o ano de 1995, quando <em>Toy Story</em> estreou.</li>
+            <li><strong>Radiator Springs:</strong> inspira-se nas cidades históricas da Rota 66.</li>
+            <li><strong>Trabalho em equipe:</strong> com Mate, Doc Hudson e os boxes, McQueen evolui dentro e fora da pista.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="simulador" class="secao">
+      <div class="container grid-2">
+        <form id="form-corrida" class="card" novalidate>
+          <h2>Simulador de Corrida</h2>
+          <p class="texto-apoio">Pista padrão de <strong>4 km</strong> por volta.</p>
+
+          <div id="mensagem-erro" class="erro-topo" role="alert" hidden></div>
+
+          <label for="piloto">Nome do Piloto</label>
+          <input type="text" id="piloto" placeholder="Ex.: Relâmpago McQueen" />
+          <small class="erro-campo" id="erro-piloto"></small>
+
+          <label for="voltas">Número de Voltas (1 a 200)</label>
+          <input type="number" id="voltas" placeholder="Ex.: 20" min="1" max="200" />
+          <small class="erro-campo" id="erro-voltas"></small>
+
+          <label for="velocidade">Velocidade Média (60 a 350 km/h)</label>
+          <input type="number" id="velocidade" placeholder="Ex.: 220" min="60" max="350" />
+          <small class="erro-campo" id="erro-velocidade"></small>
+
+          <button type="submit" class="botao">Calcular</button>
+        </form>
+
+        <div class="card resultado">
+          <h2>Resultado da Simulação</h2>
+          <p id="estado-vazio">Preencha os campos ao lado e clique em <strong>Calcular</strong>.</p>
+
+          <div id="dados-resultado" hidden>
+            <p><strong>Piloto:</strong> <span id="res-piloto"></span></p>
+            <p><strong>Distância Total:</strong> <span id="res-distancia"></span></p>
+            <p><strong>Tempo Estimado:</strong> <span id="res-tempo"></span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Feito por: Davi Antonio Albano / DS/M3/25
+      </p>
+    </div>
+  </footer>
+
+ <script src="js/script.js"></script>
+</body>
+</html>
